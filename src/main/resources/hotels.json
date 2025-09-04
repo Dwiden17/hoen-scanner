@@ -1,0 +1,22 @@
+[
+  {
+    "city": "petalborough",
+    "kind": "hotel",
+    "title": "Petalborough Inn"
+  },
+  {
+    "city": "petalborough",
+    "kind": "hotel",
+    "title": "Garden View Hotel"
+  },
+  {
+    "city": "rustburg",
+    "kind": "hotel",
+    "title": "Rustburg Lodge"
+  },
+  {
+    "city": "shaleport",
+    "kind": "hotel",
+    "title": "Shaleport Harbor Hotel"
+  }
+]

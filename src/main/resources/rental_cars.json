@@ -1,0 +1,22 @@
+[
+  {
+    "city": "petalborough",
+    "kind": "car",
+    "title": "Petalborough Car Rentals"
+  },
+  {
+    "city": "petalborough",
+    "kind": "car",
+    "title": "QuickDrive Petalborough"
+  },
+  {
+    "city": "rustburg",
+    "kind": "car",
+    "title": "Rustburg Auto Hire"
+  },
+  {
+    "city": "shaleport",
+    "kind": "car",
+    "title": "Shaleport Wheels"
+  }
+]
